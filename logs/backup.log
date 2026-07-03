@@ -1,0 +1,33 @@
+[2026-07-03 00:11:39] ===== Backup started =====
+[2026-07-03 00:11:40] Compressing folders: /home/codebind/documents /home/codebind/configs
+tar: Removing leading `/' from member names
+tar: Removing leading `/' from hard link targets
+[2026-07-03 00:11:44] Backup successful: backup_2026_07_03_001139.tar.gz (Size: 4.0K)
+[2026-07-03 00:11:46] Copied to offsite: /home/codebind/backup-system/offsite/backup_2026_07_03_001139.tar.gz
+[2026-07-03 00:11:46] Rotating backups older than 7 days
+[2026-07-03 00:11:49] Rotation complete
+[2026-07-03 00:11:50] ===== Backup finished =====
+[2026-07-03 00:36:43] ===== Restore started: backup_2026_07_03_001139.tar.gz =====
+[2026-07-03 00:36:44] Restore successful: backup_2026_07_03_001139.tar.gz
+[2026-07-03 00:36:44] ===== Restore finished =====
+[2026-07-03 00:47:51] ===== Restore started: backup_2026_07_03_001139.tar.gz =====
+[2026-07-03 00:47:51] Restore successful: backup_2026_07_03_001139.tar.gz
+[2026-07-03 00:47:52] ===== Restore finished =====
+[2026-07-03 01:01:01] ===== Backup started =====
+[2026-07-03 01:01:01] Compressing folders: /home/codebind/documents /home/codebind/configs
+tar: Removing leading `/' from member names
+tar: Removing leading `/' from hard link targets
+[2026-07-03 01:01:01] Backup successful: backup_2026_07_03_010101.tar.gz (Size: 4.0K)
+[2026-07-03 01:01:01] Copied to offsite: /home/codebind/backup-system/offsite/backup_2026_07_03_010101.tar.gz
+[2026-07-03 01:01:01] Rotating backups older than 7 days
+[2026-07-03 01:01:01] Rotation complete
+[2026-07-03 01:01:02] ===== Backup finished =====
+[2026-07-03 01:03:01] ===== Backup started =====
+[2026-07-03 01:03:01] Compressing folders: /home/codebind/documents /home/codebind/configs
+tar: Removing leading `/' from member names
+tar: Removing leading `/' from hard link targets
+[2026-07-03 01:03:01] Backup successful: backup_2026_07_03_010301.tar.gz (Size: 4.0K)
+[2026-07-03 01:03:01] Copied to offsite: /home/codebind/backup-system/offsite/backup_2026_07_03_010301.tar.gz
+[2026-07-03 01:03:01] Rotating backups older than 7 days
+[2026-07-03 01:03:01] Rotation complete
+[2026-07-03 01:03:01] ===== Backup finished =====
