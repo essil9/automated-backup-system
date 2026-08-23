@@ -8,8 +8,8 @@ LOG_FILE="/home/codebind/backup-system/logs/backup.log"
 SOURCES="/home/codebind/documents /home/codebind/configs"
 BACKUP_FILE="backup_$DATE.tar.gz"
 RETENTION_DAYS=7
-WEB_SERVER="server01@192.168.10.50"
-SSH_KEY="/home/codebind/.ssh/id_ed25519"
+WEB_SERVER="server01@*.*.*.*"
+SSH_KEY=*******
 
 # Logging function
 log() {
